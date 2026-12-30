@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mosseri in Italiano — Aggiornamenti Instagram</title>
+<meta name="description" content="Aggiornamenti, algoritmo e novità Instagram spiegati in italiano, con informazioni di Adam Mosseri e fonti datate.">
+<style>
+:root{--bg:#120826;--panel:#1d1038;--card:#251447;--text:#fff;--muted:#cfc7e8;--pink:#e1306c;--orange:#f77737;--violet:#833ab4;--line:rgba(255,255,255,.14)}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:radial-gradient(900px 600px at 85% -10%,rgba(225,48,108,.55),transparent 60%),radial-gradient(800px 600px at -10% 20%,rgba(131,58,180,.65),transparent 60%),var(--bg);color:var(--text)}
+a{color:inherit}.wrap{max-width:1180px;margin:auto;padding:28px 20px 70px}
+header{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:10px 0 28px}
+.brand{display:flex;align-items:center;gap:14px;font-weight:900;font-size:22px}.logo{width:54px;height:54px;border-radius:16px;background:linear-gradient(135deg,var(--violet),var(--pink),var(--orange));display:grid;place-items:center;font-size:28px;box-shadow:0 12px 35px rgba(225,48,108,.45)}
+.btn{display:inline-block;padding:12px 18px;border-radius:999px;background:linear-gradient(90deg,var(--pink),var(--orange));font-weight:800;text-decoration:none}
+.hero{padding:54px 0 34px;max-width:850px}.pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:8px 14px;color:var(--muted);font-weight:700;letter-spacing:.08em;font-size:12px}
+h1{font-size:clamp(44px,8vw,88px);line-height:.98;margin:22px 0}.grad{background:linear-gradient(90deg,#ff2e88,#f77737);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{font-size:20px;line-height:1.6;color:var(--muted)}
+.toolbar{position:sticky;top:0;z-index:5;background:rgba(18,8,38,.88);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:22px;padding:16px;display:grid;gap:14px}
+input{width:100%;padding:15px 17px;border-radius:14px;border:1px solid var(--line);background:#160b30;color:#fff;font-size:16px}
+.filters{display:flex;flex-wrap:wrap;gap:9px}.chip{border:1px solid var(--line);background:transparent;color:#fff;border-radius:999px;padding:9px 14px;font-weight:750;cursor:pointer}.chip.active{background:linear-gradient(90deg,var(--pink),var(--orange));border-color:transparent}
+.section{margin-top:42px}.section h2{font-size:32px;margin:0 0 18px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px}
+.card{background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.035));border:1px solid var(--line);border-radius:24px;padding:24px;min-height:270px;display:flex;flex-direction:column}
+.meta{display:flex;justify-content:space-between;color:var(--muted);font-size:13px;font-weight:750}.cat{color:#ff7aa8;text-transform:uppercase;letter-spacing:.07em}
+.card h3{font-size:26px;line-height:1.18;margin:18px 0 12px}.card p{color:var(--muted);line-height:1.6;flex:1}.source{font-size:13px;color:#a99bd0;border-top:1px solid var(--line);padding-top:14px}
+.archive{display:grid;gap:12px}.row{display:grid;grid-template-columns:130px 170px 1fr;gap:16px;align-items:center;background:rgba(255,255,255,.055);border:1px solid var(--line);border-radius:18px;padding:17px}.row time,.row span{color:var(--muted)}
+.about{background:var(--panel);border:1px solid var(--line);border-radius:26px;padding:28px;line-height:1.7;color:var(--muted)}footer{margin-top:50px;color:var(--muted);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:700px){header{align-items:flex-start}.row{grid-template-columns:1fr}.hero{padding-top:28px}}
+</style>
+</head>
+<body><div class="wrap">
+<header><div class="brand"><div class="logo">◎</div><div>Mosseri in Italiano</div></div><a class="btn" href="https://www.instagram.com/mosseri.in.italiano/">Segui su Instagram</a></header>
+<section class="hero"><span class="pill">AGGIORNAMENTI INSTAGRAM · IN ITALIANO</span><h1>Instagram spiegato <span class="grad">senza fuffa.</span></h1><p>Novità, algoritmo e dichiarazioni di Adam Mosseri tradotte e ordinate per data e argomento. Ogni notizia riporta fonte e data, così sai sempre cosa è ufficiale e cosa è solo un mito.</p></section>
+<div class="toolbar"><input id="search" type="search" placeholder="Cerca una notizia: algoritmo, AI, portata, Reel…"><div class="filters" id="filters"></div></div>
+<section class="section"><h2>Ultime notizie</h2><div class="grid" id="news"></div></section>
+<section class="section"><h2>Archivio ordinato</h2><div class="archive" id="archive"></div></section>
+<section class="section about"><h2 style="color:#fff">Come funziona</h2><p>Pubblichiamo solo aggiornamenti inerenti a Instagram: dichiarazioni di Mosseri, cambiamenti dell'algoritmo, nuove funzioni, regole per creator e contenuti AI. Le notizie sono divise per categoria, cercabili e archiviate in ordine cronologico.</p><p><a href="https://www.instagram.com/p/Dhk3GehD_DL/">Leggi il primo post su Instagram →</a></p></section>
+<footer><span>© 2026 Mosseri in Italiano</span><span>Pagina informativa indipendente, non affiliata a Meta o Instagram.</span></footer>
+</div>
+<script>
+/* PERSONALIZZAZIONE: aggiungi qui le nuove notizie. Il sito le ordina da solo per data. */
+const NEWS=[
+ {date:"2026-12-18",category:"Algoritmo",title:"Mosseri: “link in bio” non limita la portata",summary:"Adam Mosseri ha chiarito che non esiste una lista segreta di parole vietate. Scrivere “link in bio”, “vendita” o “algoritmo” non riduce la distribuzione da solo.",source:"Adam Mosseri, 18 dicembre 2026"},
+ {date:"2026-12-02",category:"Intelligenza artificiale",title:"Foto AI realistiche: serve l'etichetta",summary:"Dal 2 dicembre i contenuti AI realistici, comprese le foto che sembrano vere, senza etichetta non vengono consigliati a chi non segue il profilo. Ripetere può penalizzare l'intero account.",source:"Instagram, 2 dicembre 2026"},
+ {date:"2026-11-17",category:"Creator",title:"Protezione dei contenuti per i creator",summary:"Instagram ha aperto ai creator idonei strumenti per individuare e gestire le copie dei propri contenuti ripubblicati su Instagram e Facebook.",source:"Instagram / Adam Mosseri, 17 novembre 2026"},
+ {date:"2026-04-30",category:"Algoritmo",title:"Originalità anche per foto e caroselli",summary:"Gli account che pubblicano soprattutto contenuti di altri perdono le raccomandazioni anche per foto e caroselli, non solo per i Reel. Conta soprattutto ciò che hai pubblicato negli ultimi 30 giorni.",source:"Instagram, 30 aprile 2026"},
+ {date:"2025-01-01",category:"Algoritmo",title:"I tre segnali chiave secondo Mosseri",summary:"Tempo di visione, mi piace rispetto alla copertura e invii rispetto alla copertura sono i segnali che Mosseri indica come più importanti per la distribuzione.",source:"Adam Mosseri, serie video 2025"}
+];
+const fmt=d=>new Intl.DateTimeFormat('it-IT',{day:'numeric',month:'long',year:'numeric'}).format(new Date(d+'T12:00:00'));
+const cats=['Tutte',...new Set(NEWS.map(n=>n.category))];let active='Tutte';
+const filters=document.querySelector('#filters'),newsEl=document.querySelector('#news'),archiveEl=document.querySelector('#archive'),search=document.querySelector('#search');
+function render(){
+ const q=search.value.toLowerCase().trim();
+ const items=NEWS.filter(n=>(active==='Tutte'||n.category===active)&&(!q||JSON.stringify(n).toLowerCase().includes(q))).sort((a,b)=>b.date.localeCompare(a.date));
+ newsEl.innerHTML=items.map(n=>`<article class="card"><div class="meta"><span class="cat">${n.category}</span><time>${fmt(n.date)}</time></div><h3>${n.title}</h3><p>${n.summary}</p><div class="source">Fonte: ${n.source}</div></article>`).join('')||'<p>Nessuna notizia trovata.</p>';
+ archiveEl.innerHTML=items.map(n=>`<div class="row"><time>${fmt(n.date)}</time><span>${n.category}</span><strong>${n.title}</strong></div>`).join('');
+ filters.innerHTML=cats.map(c=>`<button class="chip ${c===active?'active':''}" data-cat="${c}">${c}</button>`).join('');
+ document.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{active=b.dataset.cat;render()});
+}
+search.oninput=render;render();
+</script></body></html>
